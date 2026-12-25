@@ -334,8 +334,8 @@ the vault stays authoritative and Unfold's validation is the contract.
 ## Stack
 
 This repo is TypeScript on Deno (`deno task ci`). Contracts in zod, projected to
-JSON Schema. Rust where toolpath's crates are reused (log, projection). No
-Python. The existing Docker files are optional local packaging; nothing requires
+JSON Schema. Rust where toolpath's crates are reused (log, projection).
+The existing Docker files are optional local packaging; nothing requires
 them.
 
 ## Roadmap
