@@ -1,0 +1,12 @@
+{
+  "@context": "../schemas/schema-org/releases/29.4/schemaorgcontext.jsonld",
+  "@type": "Catalog",
+  "@id": "https://example.org/catalog",
+  "name": "Example vault catalog",
+  "description": "The root node: every other node is reachable from here.",
+  "entrypoint": [
+    {
+      "@id": "https://example.org"
+    }
+  ]
+}
