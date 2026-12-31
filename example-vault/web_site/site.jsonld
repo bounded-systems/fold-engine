@@ -14,10 +14,5 @@
     {
       "@id": "https://example.org/pages/hello"
     }
-  ],
-  "potentialAction": [
-    {
-      "@id": "https://example.org/search"
-    }
   ]
 }
